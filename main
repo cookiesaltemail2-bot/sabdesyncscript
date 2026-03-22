@@ -1,0 +1,637 @@
+local G2L = {};
+if game.Players.LocalPlayer.PlayerGui:FindFirstChild("desyncgui") then
+	game.Players.LocalPlayer.PlayerGui.desyncgui:Destroy()
+end
+-- StarterGui.desyncgui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["Name"] = [[desyncgui]];
+G2L["1"]["ResetOnSpawn"] = false;
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.desyncgui.Main
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["Size"] = UDim2.new(0.15016, 0, 0.30798, 0);
+G2L["2"]["Position"] = UDim2.new(0.83204, 0, 0.35754, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["Name"] = [[Main]];
+
+
+-- StarterGui.desyncgui.Main.UICorner
+G2L["3"] = Instance.new("UICorner", G2L["2"]);
+
+
+
+-- StarterGui.desyncgui.Main.Inside
+G2L["4"] = Instance.new("Frame", G2L["2"]);
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4"]["Size"] = UDim2.new(0.96181, 0, 0.97853, 0);
+G2L["4"]["Position"] = UDim2.new(0.01773, 0, 0.00857, 0);
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["Name"] = [[Inside]];
+
+
+-- StarterGui.desyncgui.Main.Inside.UICorner
+G2L["5"] = Instance.new("UICorner", G2L["4"]);
+
+
+
+-- StarterGui.desyncgui.Main.Inside.UIGradient
+G2L["6"] = Instance.new("UIGradient", G2L["4"]);
+G2L["6"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(122, 0, 0)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(177, 0, 0))};
+
+
+-- StarterGui.desyncgui.Main.Inside.title
+G2L["7"] = Instance.new("TextLabel", G2L["4"]);
+G2L["7"]["TextWrapped"] = true;
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["TextSize"] = 14;
+G2L["7"]["TextScaled"] = true;
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["BackgroundTransparency"] = 1;
+G2L["7"]["Size"] = UDim2.new(0.72202, 0, 0.15674, 0);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["Text"] = [[desync gui]];
+G2L["7"]["Name"] = [[title]];
+G2L["7"]["Position"] = UDim2.new(0.13718, 0, 0.02821, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.ingredients
+G2L["8"] = Instance.new("TextLabel", G2L["4"]);
+G2L["8"]["TextWrapped"] = true;
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["TextSize"] = 14;
+G2L["8"]["TextScaled"] = true;
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["BackgroundTransparency"] = 1;
+G2L["8"]["Size"] = UDim2.new(0.72202, 0, 0.15674, 0);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["Text"] = [[synapse z, delta, and some other executors supported]];
+G2L["8"]["Name"] = [[ingredients]];
+G2L["8"]["Position"] = UDim2.new(0.13718, 0, 0.80878, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.desyncon
+G2L["9"] = Instance.new("TextButton", G2L["4"]);
+G2L["9"]["BorderSizePixel"] = 0;
+G2L["9"]["TextSize"] = 14;
+G2L["9"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["9"]["BackgroundColor3"] = Color3.fromRGB(46, 46, 46);
+G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["9"]["Size"] = UDim2.new(0.15162, 0, 0.13166, 0);
+G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["9"]["Text"] = [[]];
+G2L["9"]["Name"] = [[desyncon]];
+G2L["9"]["Position"] = UDim2.new(0.79061, 0, 0.21944, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.desyncon.UICorner
+G2L["a"] = Instance.new("UICorner", G2L["9"]);
+
+
+
+-- StarterGui.desyncgui.Main.Inside.desyncon.TextLabel
+G2L["b"] = Instance.new("TextLabel", G2L["9"]);
+G2L["b"]["TextWrapped"] = true;
+G2L["b"]["BorderSizePixel"] = 0;
+G2L["b"]["TextSize"] = 14;
+G2L["b"]["TextScaled"] = true;
+G2L["b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["b"]["BackgroundTransparency"] = 1;
+G2L["b"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["b"]["Text"] = [[enable desync]];
+G2L["b"]["Position"] = UDim2.new(-4.92857, 0, -0.09524, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.serverpos
+G2L["c"] = Instance.new("TextButton", G2L["4"]);
+G2L["c"]["BorderSizePixel"] = 0;
+G2L["c"]["TextSize"] = 14;
+G2L["c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(46, 46, 46);
+G2L["c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["c"]["Size"] = UDim2.new(0.15162, 0, 0.13166, 0);
+G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["Text"] = [[]];
+G2L["c"]["Name"] = [[serverpos]];
+G2L["c"]["Position"] = UDim2.new(0.79061, 0, 0.38558, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.serverpos.UICorner
+G2L["d"] = Instance.new("UICorner", G2L["c"]);
+
+
+
+-- StarterGui.desyncgui.Main.Inside.serverpos.TextLabel
+G2L["e"] = Instance.new("TextLabel", G2L["c"]);
+G2L["e"]["TextWrapped"] = true;
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["TextSize"] = 14;
+G2L["e"]["TextScaled"] = true;
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["BackgroundTransparency"] = 1;
+G2L["e"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["Text"] = [[show server position]];
+G2L["e"]["Position"] = UDim2.new(-4.92857, 0, -0.09524, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.deynckeybind
+G2L["f"] = Instance.new("TextButton", G2L["4"]);
+G2L["f"]["TextWrapped"] = true;
+G2L["f"]["BorderSizePixel"] = 0;
+G2L["f"]["TextSize"] = 14;
+G2L["f"]["TextScaled"] = true;
+G2L["f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["f"]["BackgroundColor3"] = Color3.fromRGB(46, 46, 46);
+G2L["f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["f"]["Size"] = UDim2.new(0.43321, 0, 0.13166, 0);
+G2L["f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["f"]["Text"] = [[M]];
+G2L["f"]["Name"] = [[deynckeybind]];
+G2L["f"]["Position"] = UDim2.new(0.28159, 0, 0.65517, 0);
+
+
+-- StarterGui.desyncgui.Main.Inside.deynckeybind.UICorner
+G2L["10"] = Instance.new("UICorner", G2L["f"]);
+
+
+
+-- StarterGui.desyncgui.Main.Inside.deynckeybind.TextLabel
+G2L["11"] = Instance.new("TextLabel", G2L["f"]);
+G2L["11"]["TextWrapped"] = true;
+G2L["11"]["BorderSizePixel"] = 0;
+G2L["11"]["TextSize"] = 14;
+G2L["11"]["TextScaled"] = true;
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["11"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["11"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["BackgroundTransparency"] = 1;
+G2L["11"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["Text"] = [[desync keybind]];
+G2L["11"]["Position"] = UDim2.new(-0.3619, 0, -1.11905, 0);
+
+
+-- StarterGui.desyncgui.Main.UIGradient
+G2L["12"] = Instance.new("UIGradient", G2L["2"]);
+G2L["12"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(52, 52, 52)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(0, 0, 0))};
+
+
+-- StarterGui.desyncgui.DesyncOnFrame
+G2L["13"] = Instance.new("Frame", G2L["1"]);
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["Size"] = UDim2.new(0, 424, 0, 115);
+G2L["13"]["Position"] = UDim2.new(0.38947, 0, 0.04259, 0);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Visible"] = false
+G2L["13"]["Name"] = [[DesyncOnFrame]];
+
+
+-- StarterGui.desyncgui.DesyncOnFrame.UIGradient
+G2L["14"] = Instance.new("UIGradient", G2L["13"]);
+G2L["14"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(122, 0, 0)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(177, 0, 0))};
+
+
+-- StarterGui.desyncgui.DesyncOnFrame.UICorner
+G2L["15"] = Instance.new("UICorner", G2L["13"]);
+
+
+
+-- StarterGui.desyncgui.DesyncOnFrame.UIStroke
+G2L["16"] = Instance.new("UIStroke", G2L["13"]);
+G2L["16"]["Thickness"] = 5.3;
+
+
+-- StarterGui.desyncgui.DesyncOnFrame.TextLabel
+G2L["17"] = Instance.new("TextLabel", G2L["13"]);
+G2L["17"]["TextWrapped"] = true;
+G2L["17"]["BorderSizePixel"] = 0;
+G2L["17"]["TextSize"] = 14;
+G2L["17"]["TextScaled"] = true;
+G2L["17"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["BackgroundTransparency"] = 1;
+G2L["17"]["Size"] = UDim2.new(0, 423, 0, 115);
+G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["Text"] = [[DESYNC ENABLED!]];
+
+local settings = {
+	useInterval = false,
+	intervalSeconds = 2
+}
+
+local enabledbuttoncolor = Color3.fromRGB(100,255,100)
+local UIS = game:GetService("UserInputService")
+local disabledbuttoncolor = Color3.fromRGB(45,45,45)
+local desyncenablebutton = G2L["9"]
+local showserverposbutton = G2L["c"]
+local keybindbutton = G2L["f"]
+local desynconframe = G2L["13"]
+local desyncenabled = false
+local showserverposenabled = false
+local hooked = false
+local desynckeybind = Enum.KeyCode.M
+local lastServerPos = nil
+local char = game.Players.LocalPlayer.Character
+local hrp = char and char:FindFirstChild("HumanoidRootPart")
+local serverFrozenPos = nil
+
+local function createCircle()
+	local model = Instance.new("Model")
+	model.Name = "Hollow Circle"
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-18.111183166503906, 0.08122772723436356, 3.8986823558807373, 0, 0, -0.9999992847442627, 0, 1, 0, 0.9999992847442627, 0, 0)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.448210716247559, 0.08122772723436356, 5.148120880126953, 0.49999988079071045, 0, 0.8660250306129456, 0, 1, 0, -0.8660250306129456, 0, 0.49999988079071045)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.845325469970703, 0.08122772723436356, 2.1317038536071777, -0.707106351852417, 0, 0.7071064710617065, 0, 1, 0, -0.7071064710617065, 0, -0.707106351852417)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-14.96553897857666, 0.08122772723436356, 1.48494291305542, -0.9659253358840942, 0, 0.25881895422935486, 0, 1, 0, -0.25881895422935486, 0, -0.9659253358840942)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-15.612305641174316, 0.08122772723436356, 6.397560119628906, 0.9999990463256836, 0, 2.9802322387695312e-08, 0, 1, 0, -2.9802322387695312e-08, 0, 0.9999990463256836)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.113420486450195, 0.08122772723436356, 3.898677110671997, 5.960464477539063e-08, 0, 0.9999995827674866, 0, 1, 0, -0.9999995827674866, 0, 5.960464477539063e-08)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-16.86174201965332, 0.08122772723436356, 6.062772750854492, 0.8660246133804321, 0, -0.499999463558197, 0, 1, 0, 0.499999463558197, 0, 0.8660246133804321)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-16.86174201965332, 0.08122772723436356, 1.7345890998840332, -0.866024911403656, 0, -0.4999997019767761, 0, 1, 0, 0.4999997019767761, 0, -0.866024911403656)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-16.259065628051758, 0.08122772723436356, 6.312416076660156, 0.9659249782562256, 0, -0.25881874561309814, 0, 1, 0, 0.25881874561309814, 0, 0.9659249782562256)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-14.362862586975098, 0.08122772723436356, 6.062768936157227, 0.8660246133804321, 0, 0.4999995827674866, 0, 1, 0, -0.4999995827674866, 0, 0.8660246133804321)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.845327377319336, 0.08122772723436356, 5.665654182434082, 0.7071065902709961, 0, 0.7071064710617065, 0, 1, 0, -0.7071064710617065, 0, 0.7071065902709961)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-17.379276275634766, 0.08122772723436356, 2.1317052841186523, -0.7071062922477722, 0, -0.7071062922477722, 0, 1, 0, 0.7071062922477722, 0, -0.7071062922477722)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-14.362861633300781, 0.08122772723436356, 1.734586477279663, -0.8660248517990112, 0, 0.4999997615814209, 0, 1, 0, -0.4999997615814209, 0, -0.8660248517990112)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.198569297790527, 0.08122772723436356, 4.545436382293701, 0.258819043636322, 0, 0.9659254550933838, 0, 1, 0, -0.9659254550933838, 0, 0.258819043636322)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-17.3792781829834, 0.08122772723436356, 5.665655136108398, 0.7071061730384827, 0, -0.7071061730384827, 0, 1, 0, 0.7071061730384827, 0, 0.7071061730384827)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.448208808898926, 0.08122772723436356, 2.6492395401000977, -0.4999997019767761, 0, 0.8660249710083008, 0, 1, 0, -0.8660249710083008, 0, -0.4999997019767761)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-18.026033401489258, 0.08122772723436356, 3.2519233226776123, -0.2588188946247101, 0, -0.9659250974655151, 0, 1, 0, 0.9659250974655151, 0, -0.2588188946247101)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-15.612298965454102, 0.08122772723436356, 1.3997986316680908, -0.9999994039535522, 0, 2.9802322387695312e-08, 0, 1, 0, -2.9802322387695312e-08, 0, -0.9999994039535522)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-17.776395797729492, 0.08122772723436356, 5.1481194496154785, 0.4999995827674866, 0, -0.8660246133804321, 0, 1, 0, 0.8660246133804321, 0, 0.4999995827674866)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-14.965547561645508, 0.08122772723436356, 6.312410354614258, 0.9659249782562256, 0, 0.2588188052177429, 0, 1, 0, -0.2588188052177429, 0, 0.9659249782562256)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-16.259057998657227, 0.08122772723436356, 1.4849474430084229, -0.9659252762794495, 0, -0.2588188648223877, 0, 1, 0, 0.2588188648223877, 0, -0.9659252762794495)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-18.026039123535156, 0.08122772723436356, 4.5454421043396, 0.2588188350200653, 0, -0.9659250974655151, 0, 1, 0, 0.9659250974655151, 0, 0.2588188350200653)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-13.198565483093262, 0.08122772723436356, 3.2519168853759766, -0.2588188648223877, 0, 0.965925395488739, 0, 1, 0, -0.965925395488739, 0, -0.2588188648223877)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "Part"
+	p.Size = Vector3.new(0.680360, 0.170090, 0.170090)
+	p.CFrame = CFrame.new(-17.776391983032227, 0.08122772723436356, 2.6492385864257812, -0.4999997019767761, 0, -0.8660248517990112, 0, 1, 0, 0.8660248517990112, 0, -0.4999997019767761)
+	p.Anchored = true
+	p.Parent = model
+	local p = Instance.new("Part")
+	p.Name = "PrimaryPart"
+	p.Size = Vector3.new(5.166755, 0.170090, 5.166766)
+	p.CFrame = CFrame.new(-15.61230182647705, 0.08122772723436356, 3.898679494857788, 0, 0, -0.9999992847442627, 0, 1, 0, 0.9999992847442627, 0, 0)
+	p.Anchored = true
+	p.Transparency = 1
+	p.Parent = model
+	p.CanCollide = false
+	p.CanTouch = false
+	p.CanQuery = false
+	model.Parent = workspace
+	model.PrimaryPart = p
+	for _, v in ipairs(model:GetDescendants()) do
+		if v:IsA("BasePart") and v.Transparency < 1 then
+			v.Material = Enum.Material.Neon
+			v.Color = Color3.fromRGB(255, 0, 0)
+			v.CanCollide = false
+			v.CanTouch = false
+			v.CanQuery = false
+		end
+	end
+	
+	return model
+end
+local function createBillboardGui()
+	local billboardgui = Instance.new("BillboardGui")
+	billboardgui.AlwaysOnTop = true
+	billboardgui.Size = UDim2.new(5, 0,3, 0)
+	billboardgui.StudsOffset = Vector3.new(0, 4, 0)
+	billboardgui.Enabled = true
+	billboardgui.Active = true
+	local frame = Instance.new("Frame", billboardgui)
+	frame.BackgroundColor3 = Color3.fromRGB(0,0,0)
+	frame.BackgroundTransparency = 0.3
+	frame.Size = UDim2.new(0.7,0,0.7,0)
+	frame.Position = UDim2.new(0.15,0,0.2,0)
+	local uicorner1 = Instance.new("UICorner", frame)
+	local frame2 = Instance.new("Frame",frame)
+	frame2.BackgroundColor3 = Color3.fromRGB(255,0,0)
+	frame2.BackgroundTransparency = 0.4
+	frame2.Position =  UDim2.new(0.02,0,0.02)
+	frame2.Size = UDim2.new(0.96,0,0.95,0)
+	local uicorner2 = Instance.new("UICorner", frame2)
+	local uigradient = Instance.new("UIGradient", frame2)
+	uigradient.Color = ColorSequence.new(Color3.fromRGB(121,0,0), Color3.fromRGB(176,0,0))
+	local textlabel = Instance.new("TextLabel", frame2)
+	textlabel.Text = "Server Pos"
+	textlabel.TextScaled = true
+	textlabel.TextColor3 = Color3.fromRGB(0,0,0)
+	textlabel.BackgroundTransparency = 1
+	textlabel.Size = UDim2.new(1,0,1,0)
+	textlabel.Font = Enum.Font.FredokaOne
+	return billboardgui
+end
+local serverposindicator = nil
+local serverposindicatorconn
+local circle
+local billboardgui
+local function createDesyncPos()
+	if circle then return end
+
+	circle = createCircle()
+	billboardgui = createBillboardGui()
+
+	circle.Parent = workspace
+	billboardgui.Parent = circle
+	billboardgui.Adornee = circle.PrimaryPart
+
+	serverposindicator = circle
+
+	serverposindicatorconn = game:GetService("RunService").RenderStepped:Connect(function()
+		if serverFrozenPos then
+			local origin = serverFrozenPos
+			local direction = Vector3.new(0, -50, 0)
+
+			local rayParams = RaycastParams.new()
+			rayParams.FilterDescendantsInstances = {game.Players.LocalPlayer.Character}
+			rayParams.FilterType = Enum.RaycastFilterType.Blacklist
+
+			local result = workspace:Raycast(origin, direction, rayParams)
+
+			if result then
+				circle:SetPrimaryPartCFrame(CFrame.new(result.Position + Vector3.new(0, 0.05, 0)))
+			else
+				circle:SetPrimaryPartCFrame(CFrame.new(serverFrozenPos))
+			end
+		end
+	end)
+end
+local function activation()
+	if raknet and raknet.desync then
+		print(game.Players.LocalPlayer.Character.HumanoidRootPart.Position)
+		task.wait(1)
+		raknet.desync(true)
+	end
+end
+local function rakhook(packet)
+	if packet.PacketId == 0x1B then
+		local buf = packet.AsBuffer
+		buffer.writeu32(buf, 1, 0xFFFFFFFF)
+		packet:SetData(buf)
+	end
+end
+
+local function cyclehook()
+	while hooked do
+		local t = os.clock()
+		raknet.add_send_hook(rakhook)
+
+		repeat task.wait() until os.clock() - t >= settings.intervalSeconds or not hooked
+
+		raknet.remove_send_hook(rakhook)
+	end
+end
+local function enableDesync()
+	desyncenabled = not desyncenabled
+
+	if desyncenabled then
+		desyncenablebutton.BackgroundColor3 = enabledbuttoncolor
+		desynconframe.Visible = true
+
+		-- 💥 SAVE SERVER POSITION RIGHT HERE
+		if hrp then
+			serverFrozenPos = hrp.Position
+			lastServerPos = serverFrozenPos
+		end
+
+		-- DESYNC ON
+		hooked = true
+		print("Desync ON")
+
+		if settings.useInterval then
+			task.spawn(cyclehook)
+			if showserverposenabled then
+				createDesyncPos()
+			end
+		else
+			raknet.add_send_hook(rakhook)
+			if showserverposenabled then
+				createDesyncPos()
+			end
+		end
+
+	else
+		desyncenablebutton.BackgroundColor3 = disabledbuttoncolor
+		desynconframe.Visible = false
+
+		-- cleanup part
+		if serverposindicator then
+			serverposindicator:Destroy()
+			serverposindicator = nil
+		end
+		if serverposindicatorconn then
+			serverposindicatorconn:Disconnect()
+			serverposindicatorconn = nil
+		end
+		if circle then
+			circle:Destroy()
+			circle = nil
+		end
+
+		if billboardgui then
+			billboardgui:Destroy()
+			billboardgui = nil
+		end
+
+		-- DESYNC OFF
+		hooked = false
+		print("Desync OFF")
+
+		raknet.remove_send_hook(rakhook)
+	end
+end
+desyncenablebutton.MouseButton1Click:Connect(function()
+	enableDesync()
+end)
+local waitingForKeybind = false
+keybindbutton.MouseButton1Click:Connect(function()
+	waitingForKeybind = true
+	keybindbutton.Text = "waiting for keybind..."
+
+	local connection
+	connection = UIS.InputBegan:Connect(function(input, gp)
+		if gp then return end
+		if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
+
+		desynckeybind = input.KeyCode
+		keybindbutton.Text = input.KeyCode.Name
+		
+		connection:Disconnect()
+		task.wait(1)
+		waitingForKeybind = false
+	end)
+end)
+showserverposbutton.MouseButton1Click:Connect(function()
+	showserverposenabled = not showserverposenabled
+
+	if showserverposenabled then
+		showserverposbutton.BackgroundColor3 = enabledbuttoncolor
+
+		-- if desync already on, create indicator immediately
+		if desyncenabled then
+			createDesyncPos()
+		end
+	else
+		showserverposbutton.BackgroundColor3 = disabledbuttoncolor
+
+		-- remove indicator when turning off
+		if serverposindicator then
+			serverposindicator:Destroy()
+			serverposindicator = nil
+		end
+		if serverposindicatorconn then
+			serverposindicatorconn:Disconnect()
+			serverposindicatorconn = nil
+		end
+		if circle then
+			circle:Destroy()
+			circle = nil
+		end
+		if billboardgui then
+			billboardgui:Destroy()
+			billboardgui = nil
+		end
+	end
+end)
+
+UIS.InputBegan:Connect(function(input, gp)
+	if gp then return end
+	if waitingForKeybind then return end
+
+	if input.KeyCode == desynckeybind then
+		enableDesync()
+	end
+end)
+
+return G2L["1"], require;
